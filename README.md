@@ -721,8 +721,8 @@ uv run --env-file .env -- python -u -m src.tools.calibrate_macro_series \
 
 **Risk-MAS** - 让风控更智能、更可靠
 
-[![GitHub](https://img.shields.io/badge/GitHub-Repository-black?logo=github)](https://github.com/huangyi0827/9-Risk-MAS)
+[![GitHub](https://img.shields.io/badge/GitHub-Repository-black?logo=github)](https://github.com/CUFEL-X/9-Risk-MAS)
 
-如有问题或建议，欢迎提交 [Issue](https://github.com/huangyi0827/9-Risk-MAS/issues)
+如有问题或建议，欢迎提交 [Issue](https://github.com/CUFEL-X/9-Risk-MAS/issues)
 
 </div>
